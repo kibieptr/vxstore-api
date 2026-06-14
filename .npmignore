@@ -1,0 +1,10 @@
+# File .env tidak boleh ikut ke npm!
+.env
+.env.*
+!.env.example
+
+# Dev files
+.git
+.gitignore
+*.zip
+node_modules/

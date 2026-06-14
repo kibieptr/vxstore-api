@@ -1,0 +1,52 @@
+{
+  "name": "@vxstore/api",
+  "version": "1.0.0",
+  "description": "Node.js client untuk Virexa Store Marketplace API",
+  "type": "module",
+  "main": "./api_check_status.js",
+  "exports": {
+    ".": "./api_check_status.js",
+    "./products": "./getproducts.js",
+    "./orders": "./orders.js",
+    "./stock": "./stock.js",
+    "./payment": "./payment.js"
+  },
+  "bin": {
+    "vx-orders": "./orders.js",
+    "vx-stock": "./stock.js",
+    "vx-payment": "./payment.js",
+    "vx-list": "./list_ids.js",
+    "vx-rate": "./check_rate.js"
+  },
+  "files": [
+    "*.js",
+    ".env.example",
+    "README.md"
+  ],
+  "scripts": {
+    "products": "node getproducts.js",
+    "orders": "node orders.js",
+    "list": "node list_ids.js",
+    "rate": "node check_rate.js"
+  },
+  "keywords": [
+    "virexa",
+    "marketplace",
+    "api",
+    "store",
+    "indonesia"
+  ],
+  "author": "vxstore",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vxstore-api/api.git"
+  },
+  "homepage": "https://store.virexaseeks.my.id",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
